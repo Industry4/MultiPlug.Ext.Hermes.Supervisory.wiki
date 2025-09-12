@@ -1,1 +1,4 @@
-Welcome to the MultiPlug.Ext.Hermes.Supervisory wiki!
+## The Hermes Standard Supervisory App
+
+If you are a BETA User
+* [How To: Install and Setup](Install-and-Setup-The-Hermes-Standard-Supervisory-App-BETA)
