@@ -15,7 +15,7 @@
 * On the **Client** you wish to connect to navigate to `/extensions/MultiPlug.Ext.Hermes/supervisory/` within **MultiPlug.Ext.Hermes** and Enable Hermes Communications.
 <img width="220" height="106" alt="image" src="https://github.com/user-attachments/assets/1812c189-622f-4f4a-a348-1da456b0d33b" />
 
-* **Note** the IP Address and Port Number of SupervisoryXMLRead Event within **Multiplug.Ext.Network.Sockets**
+* **Note** the IP Address and Port Number of **SupervisoryXMLRead** Event within **Multiplug.Ext.Network.Sockets**
 * By default the Port Number is 50200
 
 ### 5. Navigate to Multiplug.Ext.Hermes.Supervisory
