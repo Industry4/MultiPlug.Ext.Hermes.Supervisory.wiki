@@ -28,14 +28,14 @@
 * Save the New Connection
 <img width="97" height="88" alt="image" src="https://github.com/user-attachments/assets/9d0dacc4-acc4-4d0d-b927-eced34349fb4" />
 
-### 6. Push the Recipe to MultiPlug.Ext.Network.Sockets
+### 7. Push the Recipe to MultiPlug.Ext.Network.Sockets
 * This will connect Multiplug.Ext.Hermes.Supervisory to MultiPlug.Ext.Network.Sockets
 <img width="267" height="160" alt="image" src="https://github.com/user-attachments/assets/3b75241c-55b8-4c72-ab3a-3c34c1407fb8" />
 
 * Send Recipe
 <img width="461" height="156" alt="image" src="https://github.com/user-attachments/assets/669a0eed-74da-4f18-9548-f62f699fe569" />
 
-### 7. Set the IP Address and Port Number in MultiPlug.Ext.Network.Sockets
+### 8. Set the IP Address and Port Number in MultiPlug.Ext.Network.Sockets
 <img width="456" height="170" alt="image" src="https://github.com/user-attachments/assets/1425ff9e-ff2e-40a6-9d39-1f12b3b086b0" />
 
 * A shortcut is available by clicking **View IP Address and Port Number**
@@ -44,10 +44,10 @@
 * Use the details you **Noted** at step 4
 <img width="600" height="332" alt="image" src="https://github.com/user-attachments/assets/ba7ee41b-5d31-4e98-b112-6e8ae0e89b0d" />
 
-### 8. Restart MultiPlug
+### 9. Restart MultiPlug
 <img width="226" height="142" alt="image" src="https://github.com/user-attachments/assets/7e0cfeb5-b17f-4c84-87e1-23c9bc646871" />
 
-### 9. Run a Board through the Hermes Machine
+### 10. Run a Board through the Hermes Machine
 * Machines will **auto populate** once the first Board has moved.
 * Boards will be displayed
 
