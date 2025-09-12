@@ -44,6 +44,16 @@
 * Use the details you **Noted** at step 4
 <img width="600" height="332" alt="image" src="https://github.com/user-attachments/assets/ba7ee41b-5d31-4e98-b112-6e8ae0e89b0d" />
 
+### 8. Restart MultiPlug
+<img width="226" height="142" alt="image" src="https://github.com/user-attachments/assets/7e0cfeb5-b17f-4c84-87e1-23c9bc646871" />
+
+### 9. Run a Board through the Hermes Machine
+* Machines will auto populate
+* Boards will be displayed
+
+<img width="736" height="401" alt="image" src="https://github.com/user-attachments/assets/e23326eb-93d0-465b-9be7-3b7190a9f8e9" />
+
+
 
 
 
