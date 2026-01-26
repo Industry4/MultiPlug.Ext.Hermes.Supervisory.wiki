@@ -60,7 +60,7 @@ _**Known Bug (in 0.0.15)**_
 * Machines will **auto populate** once the first Board has moved.
 * Boards will be displayed
 
-<img width="736" height="401" alt="image" src="https://github.com/user-attachments/assets/e23326eb-93d0-465b-9be7-3b7190a9f8e9" />
+<img width="847" height="605" alt="image" src="https://github.com/user-attachments/assets/e6b33e7c-6fca-450d-a90a-d57b5908965b" />
 
 
 
