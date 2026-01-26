@@ -24,7 +24,7 @@
 
 ### 6. Add a new Machine Connection
 * Navigate to `/extensions/multiplug.ext.hermes.supervisory/connections/`
-<img width="339" height="144" alt="image" src="https://github.com/user-attachments/assets/97820489-f158-4743-af3f-ccf3fbc617f2" />
+<img width="744" height="155" alt="image" src="https://github.com/user-attachments/assets/b999df14-2a62-47c7-8b01-1763a4fc932e" />
 
 * Save the New Connection
 <img width="97" height="88" alt="image" src="https://github.com/user-attachments/assets/9d0dacc4-acc4-4d0d-b927-eced34349fb4" />
