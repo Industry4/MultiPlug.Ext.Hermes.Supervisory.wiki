@@ -56,6 +56,7 @@ _**Known Bug (in 0.0.15)**_
 <img width="226" height="142" alt="image" src="https://github.com/user-attachments/assets/7e0cfeb5-b17f-4c84-87e1-23c9bc646871" />
 
 ### 10. Run a Board through the Hermes Machine
+* Navigate to `/extensions/multiplug.ext.hermes.supervisory/`
 * Machines will **auto populate** once the first Board has moved.
 * Boards will be displayed
 
