@@ -23,6 +23,7 @@
 <img width="267" height="139" alt="image" src="https://github.com/user-attachments/assets/7bcc195f-c640-4762-b8ed-63042468f9de" />
 
 ### 6. Add a new Machine Connection
+* Navigate to `/extensions/multiplug.ext.hermes.supervisory/connections/`
 <img width="339" height="144" alt="image" src="https://github.com/user-attachments/assets/97820489-f158-4743-af3f-ccf3fbc617f2" />
 
 * Save the New Connection
