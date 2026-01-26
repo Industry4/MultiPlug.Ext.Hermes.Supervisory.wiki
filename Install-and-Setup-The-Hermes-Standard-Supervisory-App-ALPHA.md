@@ -45,6 +45,13 @@
 * Use the details you **Noted** at step 4
 <img width="600" height="332" alt="image" src="https://github.com/user-attachments/assets/ba7ee41b-5d31-4e98-b112-6e8ae0e89b0d" />
 
+_**Known Bug (in 0.0.15)**_
+* Navigate back to the Connection `/extensions/multiplug.ext.hermes.supervisory/connections/`
+* Untick Enabled
+* Save
+* Tick Enabled
+* Save
+
 ### 9. Restart MultiPlug
 <img width="226" height="142" alt="image" src="https://github.com/user-attachments/assets/7e0cfeb5-b17f-4c84-87e1-23c9bc646871" />
 
