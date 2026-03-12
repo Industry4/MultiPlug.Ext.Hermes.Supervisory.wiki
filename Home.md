@@ -6,7 +6,7 @@ If you are a ALPHA User
 * [How To: Install and Setup](Install-and-Setup-The-Hermes-Standard-Supervisory-App-ALPHA)
 * [Latest Software Releases](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/releases)
 
-Videos
+## YouTube Videos
 
 1. [Hermes Standard Supervisory App MVP Overview](https://www.youtube.com/watch?v=TpIVZYqkDw8)
 2. [Adding IPC-HERMES-9852 Supervisory Machine Connections](https://www.youtube.com/watch?v=BZOyhG6NF34)
