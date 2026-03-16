@@ -19,3 +19,8 @@ If you are a ALPHA User
 
 1. [Hermes Standard Supervisory App MVP Overview](https://www.youtube.com/watch?v=TpIVZYqkDw8)
 2. [Adding IPC-HERMES-9852 Supervisory Machine Connections](https://www.youtube.com/watch?v=BZOyhG6NF34)
+
+## Other Links
+
+* [4IR.UK linkedIn](https://www.linkedin.com/company/4ir-uk-british-systems/)
+* [SMEMA Hermes Adaptor](https://www.4ir.uk/products/smema-hermes-adaptor/)
