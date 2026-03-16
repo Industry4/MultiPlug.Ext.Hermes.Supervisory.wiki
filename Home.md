@@ -7,7 +7,7 @@ If you are a ALPHA User
 * [Latest Software Releases](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/releases)
 
 ## Newsletter
-* [Add yourself to the Newsletter](http://eepurl.com/jBQ_aA) to be kept up to date
+* [Add yourself to the Newsletter](http://eepurl.com/jBQ_aA) to be kept up to date.
 
 ## Software Releases
 * Create a GitHub Account and add yourself to the '[Watch](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/watchers)' of this repository.
