@@ -9,6 +9,9 @@ If you are a ALPHA User
 ## Newsletter
 * [Add yourself to the Newsletter to be kept up to date](http://eepurl.com/jBQ_aA)
 
+## Software Releases
+* Create a GitHub Account and add yourself to the '[Watch](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/watchers)' of this repository.
+
 ## YouTube Videos
 
 1. [Hermes Standard Supervisory App MVP Overview](https://www.youtube.com/watch?v=TpIVZYqkDw8)
