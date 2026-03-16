@@ -11,6 +11,8 @@ If you are a ALPHA User
 
 ## Software Releases
 * Create a GitHub Account and add yourself to the '[Watch](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/watchers)' of this repository.
+* Request functionality by [adding a issue](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/issues) and add the [Label](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/labels) **User Request**
+* Or Email **hermes.supervisory.app@4ir.uk**
 
 ## YouTube Videos
 
