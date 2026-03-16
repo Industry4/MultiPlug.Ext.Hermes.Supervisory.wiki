@@ -1,5 +1,5 @@
 ## The Hermes Standard Supervisory App
-[the-hermes-standard-supervisory.app](https://www.the-hermes-standard-supervisory.app/)
+Brochure website: [the-hermes-standard-supervisory.app](https://www.the-hermes-standard-supervisory.app/)
 
 
 If you are a ALPHA User
