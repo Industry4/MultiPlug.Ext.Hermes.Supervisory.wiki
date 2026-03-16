@@ -9,7 +9,7 @@ If you are a ALPHA User
 ## Email Newsletter
 * [Add yourself to the Newsletter](http://eepurl.com/jBQ_aA) to be kept up to date.
 
-## Software Releases
+## Software Releases and Progress
 * Create a GitHub Account and add yourself to the '[Watch](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/watchers)' of this repository.
 * To **Request functionality** [add a Issue](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/issues) and add the [Label](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/labels) `User Request`
 * Or Email `hermes.supervisory.app@4IR.UK` you can use that also for questions and any conversation.
