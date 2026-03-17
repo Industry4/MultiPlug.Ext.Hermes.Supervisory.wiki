@@ -16,6 +16,7 @@ If you are a ALPHA User
 * To **Record Bugs** [add a Issue](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/issues) and add the [Label](https://github.com/Industry4/MultiPlug.Ext.Hermes.Supervisory/labels) `Investigate` (note that this is ALPHA)
 
 ## YouTube Videos
+**[The Hermes Standard Supervisory App YouTube Channel](https://www.youtube.com/@hermes-standard-supervisory/videos)**
 
 1. [Hermes Standard Supervisory App MVP Overview](https://www.youtube.com/watch?v=TpIVZYqkDw8)
 2. [Adding IPC-HERMES-9852 Supervisory Machine Connections](https://www.youtube.com/watch?v=BZOyhG6NF34)
